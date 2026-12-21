@@ -1,5 +1,22 @@
-# Ignore the virtual environment directory
+# Python environments and caches
+.venv/
+venv/
 clustering-venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
 
-# Ignore the config.py file
+# Local credentials and operating-system metadata
+.env
+.env.*
+.DS_Store
+
+# External inputs and new generated outputs stay local.
+# Existing tracked link lists remain versioned.
+data/raw/*
+data/processed/*
+!data/processed/.gitkeep
+
+# Preserve the old local-config exclusions for existing checkouts.
+/Code-Files/config.py
 ethereum-clustering/Code-Files/config.py

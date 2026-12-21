@@ -1,0 +1,6 @@
+aiometer
+httpx
+matplotlib
+numpy
+pandas
+requests
